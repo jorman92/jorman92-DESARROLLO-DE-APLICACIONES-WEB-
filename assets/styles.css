@@ -1,12 +1,16 @@
-/* =====================================
+/* ==========================================
    SISTEMA DE GESTIÓN DE VENTAS XYZ
-   Desarrollo Web - Semana 3
+   Desarrollo de Aplicaciones Web
+   Semana 4 - CSS3 y Bootstrap
    Autor: Yorman Hurtado
-===================================== */
+========================================== */
+
+
+/* COLORES GENERALES */
 
 :root {
     --azul-oscuro: #142b49;
-    --azul: #2563eb;
+    --azul-principal: #2563eb;
     --azul-claro: #eaf1ff;
     --fondo: #f3f6fb;
     --blanco: #ffffff;
@@ -15,11 +19,8 @@
     --borde: #dce4ef;
 }
 
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
+
+/* ESTILOS GENERALES */
 
 html {
     scroll-behavior: smooth;
@@ -32,169 +33,180 @@ body {
     line-height: 1.7;
 }
 
-.contenedor {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
+h1,
+h2,
+h3 {
+    font-weight: bold;
 }
+
+h2,
+h3 {
+    color: var(--azul-oscuro);
+}
+
+a {
+    overflow-wrap: anywhere;
+}
+
+
+/* NAVEGACIÓN */
+
+.navbar {
+    background-color: var(--azul-oscuro) !important;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.navbar .nav-link {
+    color: var(--blanco);
+    margin: 0 8px;
+    transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: #93c5fd;
+}
+
 
 /* ENCABEZADO */
 
 .encabezado {
-    background: linear-gradient(135deg, #142b49, #2456a6);
+    background: linear-gradient(
+        135deg,
+        #142b49,
+        #2456a6
+    );
+
     color: var(--blanco);
-    text-align: center;
-    padding: 65px 20px;
+    padding: 75px 20px;
 }
 
 .encabezado h1 {
-    font-size: 2.5rem;
+    color: var(--blanco);
+    font-size: 2.7rem;
+    margin-bottom: 20px;
+}
+
+.encabezado .lead {
+    max-width: 750px;
+    margin: 0 auto 20px;
+}
+
+.semana {
+    color: #bfdbfe;
+    font-weight: bold;
     margin-bottom: 15px;
 }
 
-.encabezado p {
-    font-size: 1.05rem;
-}
-
-.etiqueta {
-    color: #bfdbfe;
-    font-weight: bold;
-    margin-bottom: 12px;
-}
-
-/* NAVEGACIÓN */
-
-.navegacion {
-    background-color: var(--blanco);
-    border-bottom: 1px solid var(--borde);
-    position: sticky;
-    top: 0;
-    z-index: 10;
-}
-
-.menu {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    padding: 15px;
-}
-
-.menu a {
-    text-decoration: none;
-    color: var(--azul-oscuro);
-    font-weight: bold;
-    padding: 8px 15px;
-    border-radius: 6px;
-    transition: 0.3s;
-}
-
-.menu a:hover {
-    background-color: var(--azul-claro);
-    color: var(--azul);
-}
 
 /* SECCIONES */
 
 .seccion {
     background-color: var(--blanco);
     padding: 35px;
-    margin: 30px 0;
-    border-radius: 12px;
+    border-radius: 14px;
     border: 1px solid var(--borde);
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-    scroll-margin-top: 100px;
+
+    box-shadow: 0 5px 18px rgba(
+        0,
+        0,
+        0,
+        0.05
+    );
 }
 
-.seccion h2,
-.informacion-adicional h2 {
-    color: var(--azul-oscuro);
-    font-size: 1.8rem;
+section {
+    scroll-margin-top: 80px;
+}
+
+.seccion h2 {
     margin-bottom: 20px;
-    border-left: 5px solid var(--azul);
+    border-left: 5px solid var(--azul-principal);
     padding-left: 15px;
-}
-
-.seccion h3 {
-    color: var(--azul-oscuro);
-    margin: 20px 0 10px;
 }
 
 .seccion p {
     margin-bottom: 15px;
-    text-align: justify;
 }
 
-/* BOTÓN */
-
-.boton {
-    display: inline-block;
-    background-color: var(--azul);
-    color: var(--blanco);
-    text-decoration: none;
-    padding: 12px 22px;
-    border-radius: 7px;
-    font-weight: bold;
-    margin-top: 10px;
-    transition: 0.3s;
-}
-
-.boton:hover {
-    background-color: var(--azul-oscuro);
-}
 
 /* IMAGEN */
 
-.imagen-proyecto {
-    margin-top: 25px;
-    text-align: center;
+figure {
+    margin: 0;
 }
 
-.imagen-proyecto img {
+figure img {
     width: 100%;
-    max-width: 750px;
     height: auto;
-    border-radius: 10px;
-    border: 1px solid var(--borde);
+    border-radius: 12px;
 }
 
-.imagen-proyecto figcaption {
+figcaption {
     color: var(--gris);
     font-size: 0.9rem;
-    margin-top: 10px;
 }
 
-/* SERVICIOS */
 
-.tarjetas {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    margin: 25px 0;
+/* TARJETAS DE SERVICIOS */
+
+.card {
+    border: 1px solid var(--borde);
+    border-radius: 14px;
+
+    box-shadow: 0 5px 15px rgba(
+        0,
+        0,
+        0,
+        0.06
+    );
+
+    transition: transform 0.3s,
+                box-shadow 0.3s;
 }
 
-.tarjeta {
-    background-color: var(--azul-claro);
-    padding: 25px;
-    border-radius: 10px;
-    border: 1px solid #d5e3ff;
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px rgba(
+        0,
+        0,
+        0,
+        0.12
+    );
 }
 
-.tarjeta h3 {
-    margin-top: 0;
+.card-title {
+    color: var(--azul-oscuro);
+    font-weight: bold;
+    margin-bottom: 15px;
 }
 
-.tarjeta p {
-    margin-bottom: 0;
+.card-text {
+    color: var(--texto);
 }
 
-.lista-servicios {
-    margin: 15px 0 15px 25px;
+
+/* BOTONES */
+
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
 }
 
-.lista-servicios li {
-    margin-bottom: 8px;
+.btn-primary {
+    background-color: var(--azul-principal);
+    border-color: var(--azul-principal);
 }
+
+.btn-primary:hover {
+    background-color: var(--azul-oscuro);
+    border-color: var(--azul-oscuro);
+}
+
 
 /* VIDEO */
 
@@ -209,61 +221,63 @@ body {
     max-width: 315px;
     aspect-ratio: 9 / 16;
     height: auto;
+
     border: none;
     border-radius: 12px;
     background-color: #111827;
 }
 
-/* CONTACTO */
 
-.lista-contacto {
-    list-style: none;
-    padding: 0;
+/* FORMULARIO */
+
+.form-label {
+    font-weight: 600;
+    color: var(--azul-oscuro);
 }
 
-.lista-contacto li {
-    padding: 13px 0;
-    border-bottom: 1px solid var(--borde);
-    overflow-wrap: anywhere;
+.form-control {
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    padding: 12px;
 }
 
-.lista-contacto a,
-.nota a {
-    color: var(--azul);
-    text-decoration: none;
+.form-control:focus {
+    border-color: var(--azul-principal);
+
+    box-shadow: 0 0 0 0.2rem rgba(
+        37,
+        99,
+        235,
+        0.15
+    );
 }
 
-.lista-contacto a:hover,
-.nota a:hover {
-    text-decoration: underline;
-}
-
-.nota {
-    font-size: 0.9rem;
-    color: var(--gris);
-    margin-top: 15px;
-}
 
 /* INFORMACIÓN ADICIONAL */
 
 .informacion-adicional {
-    background-color: #eaf1ff;
-    border-left: 5px solid var(--azul);
+    background-color: var(--azul-claro);
+    border-left: 5px solid var(--azul-principal);
+
     padding: 30px;
-    margin: 30px 0;
     border-radius: 10px;
+}
+
+.informacion-adicional h2 {
+    margin-bottom: 15px;
 }
 
 .informacion-adicional p {
     margin-bottom: 12px;
 }
 
+
 /* PIE DE PÁGINA */
 
 .pie-pagina {
     background-color: var(--azul-oscuro);
     color: var(--blanco);
-    text-align: center;
+
     padding: 35px 20px;
     margin-top: 40px;
 }
@@ -272,14 +286,36 @@ body {
     margin-bottom: 5px;
 }
 
+
 /* ACCESIBILIDAD */
 
-a:focus-visible {
+a:focus-visible,
+button:focus-visible {
     outline: 3px solid #f59e0b;
     outline-offset: 3px;
 }
 
-/* ADAPTACIÓN A CELULARES */
+
+/* DISEÑO RESPONSIVO PARA TABLETAS */
+
+@media (max-width: 992px) {
+
+    .encabezado h1 {
+        font-size: 2.2rem;
+    }
+
+    .encabezado {
+        padding: 55px 20px;
+    }
+
+    .seccion {
+        padding: 25px;
+    }
+
+}
+
+
+/* DISEÑO RESPONSIVO PARA CELULARES */
 
 @media (max-width: 768px) {
 
@@ -291,29 +327,43 @@ a:focus-visible {
         font-size: 1.8rem;
     }
 
-    .menu {
-        gap: 5px;
-    }
-
-    .menu a {
-        padding: 8px 10px;
-        font-size: 0.9rem;
+    .encabezado .lead {
+        font-size: 1rem;
     }
 
     .seccion {
-        padding: 22px;
-        margin: 20px 0;
+        padding: 20px;
     }
 
     .seccion h2 {
         font-size: 1.5rem;
     }
 
-    .tarjetas {
-        grid-template-columns: 1fr;
+    .card {
+        margin-bottom: 10px;
+    }
+
+    .btn-lg {
+        font-size: 1rem;
     }
 
     .informacion-adicional {
-        padding: 22px;
+        padding: 20px;
     }
+
+}
+
+
+/* REDUCIR ANIMACIONES SI EL USUARIO LO PREFIERE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .card {
+        transition: none;
+    }
+
 }

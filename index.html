@@ -1,274 +1,581 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Sistema de Gestión de Ventas XYZ">
-    <title>Sistema de Gestión de Ventas XYZ</title>
+
+    <meta name="description"
+        content="Sistema de Gestión de Ventas XYZ - Proyecto de Desarrollo Web Semana 4">
+
+    <title>Sistema de Gestión de Ventas XYZ | Semana 4</title>
+
+    <!-- Bootstrap 5 -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Mis estilos -->
     <link rel="stylesheet" href="assets/styles.css">
 </head>
 
 <body>
 
-    <header class="encabezado">
-        <div class="contenedor">
-            <p class="etiqueta">Desarrollo Web | Semana 3</p>
-            <h1>Sistema de Gestión de Ventas XYZ</h1>
-            <p>Una solución para organizar y administrar las ventas de un negocio.</p>
-        </div>
-    </header>
+    <!-- ENCABEZADO Y NAVEGACIÓN -->
 
-    <nav class="navegacion" aria-label="Navegación principal">
-        <div class="contenedor menu">
-            <a href="#inicio">Inicio</a>
-            <a href="#quienes-somos">Quiénes Somos</a>
-            <a href="#servicios">Servicios</a>
-            <a href="#contacto">Contacto</a>
-        </div>
-    </nav>
+    <header id="inicio">
 
-    <main class="contenedor">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
 
-        <!-- INICIO -->
-        <section id="inicio" class="seccion">
-            <h2>Inicio</h2>
+            <div class="container">
 
-            <p>
-                Bienvenidos al Sistema de Gestión de Ventas XYZ.
-                Este proyecto representa una propuesta de sistema web
-                para facilitar la administración de las actividades
-                comerciales de un negocio.
-            </p>
+                <a class="navbar-brand fw-bold" href="#inicio">
+                    Ventas XYZ
+                </a>
 
-            <p>
-                Mi objetivo es presentar una plataforma que permita
-                organizar la información de clientes, productos y ventas,
-                utilizando una interfaz sencilla y fácil de comprender.
-            </p>
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal"
+                    aria-expanded="false"
+                    aria-label="Mostrar menú">
 
-            <a class="boton" href="#servicios">Conocer los servicios</a>
-        </section>
+                    <span class="navbar-toggler-icon"></span>
 
-        <!-- QUIÉNES SOMOS -->
-        <section id="quienes-somos" class="seccion">
-            <h2>Quiénes Somos</h2>
+                </button>
 
-            <p>
-                El Sistema de Gestión de Ventas XYZ es un proyecto
-                académico que estoy desarrollando como parte de la
-                asignatura Desarrollo de Aplicaciones Web.
-                La idea principal consiste en presentar una propuesta
-                tecnológica orientada a mejorar la organización de
-                las actividades comerciales de pequeños negocios
-                y emprendimientos.
-            </p>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
 
-            <p>
-                Mediante este proyecto busco representar cómo una
-                herramienta informática puede contribuir al registro
-                de productos, la administración de clientes y el
-                seguimiento de las ventas. También considero importante
-                que un sistema de este tipo tenga una presentación
-                clara, ordenada y accesible para sus usuarios.
-            </p>
+                    <ul class="navbar-nav ms-auto">
 
-            <p>
-                Actualmente estoy trabajando en la estructura visual
-                de la página mediante HTML5 y CSS3. En esta tercera
-                semana incorporé nuevas secciones, un menú de navegación
-                y elementos semánticos que permiten organizar mejor
-                la información. Mi propósito es continuar mejorando
-                el proyecto durante las siguientes actividades,
-                aplicando progresivamente los conocimientos adquiridos
-                en clase.
-            </p>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#inicio">Inicio</a>
+                        </li>
 
-            <figure class="imagen-proyecto">
-                <img
-                    src="assets/gestion-ventas.jpg"
-                    alt="Imagen ilustrativa de la gestión de ventas de un negocio"
-                    loading="lazy"
-                >
-                <figcaption>
-                    Imagen ilustrativa del proyecto de gestión de ventas.
-                </figcaption>
-            </figure>
-        </section>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#quienes-somos">
+                                Quiénes Somos
+                            </a>
+                        </li>
 
-        <!-- SERVICIOS -->
-        <section id="servicios" class="seccion">
-            <h2>Servicios y funcionalidades propuestas</h2>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#servicios">
+                                Servicios
+                            </a>
+                        </li>
 
-            <p>
-                El sistema está pensado para ofrecer las siguientes
-                funcionalidades en futuras etapas de desarrollo:
-            </p>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">
+                                Contacto
+                            </a>
+                        </li>
 
-            <div class="tarjetas">
+                    </ul>
 
-                <article class="tarjeta">
-                    <h3>Gestión de clientes</h3>
-                    <p>
-                        Organización de la información de los clientes
-                        para facilitar su consulta y administración.
-                    </p>
-                </article>
-
-                <article class="tarjeta">
-                    <h3>Control de productos</h3>
-                    <p>
-                        Registro de productos, precios y cantidades
-                        disponibles en el negocio.
-                    </p>
-                </article>
-
-                <article class="tarjeta">
-                    <h3>Registro de ventas</h3>
-                    <p>
-                        Seguimiento de las operaciones comerciales
-                        realizadas diariamente.
-                    </p>
-                </article>
-
-                <article class="tarjeta">
-                    <h3>Facturación</h3>
-                    <p>
-                        Propuesta de organización de comprobantes
-                        e información relacionada con las ventas.
-                    </p>
-                </article>
+                </div>
 
             </div>
 
-            <h3>Principales servicios</h3>
+        </nav>
 
-            <ul class="lista-servicios">
-                <li>Administración de clientes.</li>
-                <li>Registro y consulta de productos.</li>
-                <li>Control de ventas.</li>
-                <li>Organización de información comercial.</li>
-                <li>Consulta de reportes de ventas.</li>
-            </ul>
+        <div class="encabezado text-center">
+
+            <div class="container">
+
+                <p class="semana">
+                    Desarrollo de Aplicaciones Web | Semana 4
+                </p>
+
+                <h1>Sistema de Gestión de Ventas XYZ</h1>
+
+                <p class="lead">
+                    Una propuesta tecnológica para organizar
+                    clientes, productos y ventas.
+                </p>
+
+                <a href="#servicios" class="btn btn-primary btn-lg m-3">
+                    Conocer los servicios
+                </a>
+
+                <a href="#contacto" class="btn btn-outline-light btn-lg m-3">
+                    Contacto
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+
+    <main class="container my-5">
+
+        <!-- QUIÉNES SOMOS -->
+
+        <section id="quienes-somos" class="seccion p-3 mb-5">
+
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-7">
+
+                    <h2>Quiénes Somos</h2>
+
+                    <p>
+                        El Sistema de Gestión de Ventas XYZ es un proyecto
+                        académico que estoy desarrollando como parte de
+                        la asignatura Desarrollo de Aplicaciones Web.
+                        Mi objetivo es presentar una propuesta tecnológica
+                        que permita mejorar la organización de las
+                        actividades comerciales de pequeños negocios
+                        y emprendimientos.
+                    </p>
+
+                    <p>
+                        A través de este proyecto busco representar
+                        cómo una herramienta informática puede facilitar
+                        la administración de clientes, el registro de
+                        productos y el seguimiento de las ventas.
+                        También considero importante que una página web
+                        tenga una estructura clara y una presentación
+                        sencilla para que los usuarios puedan encontrar
+                        fácilmente la información.
+                    </p>
+
+                    <p>
+                        Durante la Semana 2 desarrollé la primera versión
+                        de mi página utilizando HTML y CSS.
+                        En la Semana 3 incorporé etiquetas semánticas,
+                        nuevas secciones, imágenes y un video.
+                        Ahora, en la Semana 4, estoy aplicando CSS3
+                        y Bootstrap para mejorar el diseño visual
+                        y adaptar el contenido a diferentes dispositivos.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <figure>
+
+                        <img
+                            src="assets/gestion-ventas.jpg"
+                            class="img-fluid rounded shadow"
+                            alt="Imagen ilustrativa del sistema de gestión de ventas">
+
+                        <figcaption class="text-center mt-2">
+                            Sistema de Gestión de Ventas XYZ
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SERVICIOS -->
+
+        <section id="servicios" class="mb-5">
+
+            <h2 class="text-center mb-4">
+                Servicios y funcionalidades
+            </h2>
+
+            <p class="text-center mb-4">
+                Estas son algunas de las funcionalidades
+                que propongo para el sistema.
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+
+                    <article class="card h-100">
+
+                        <div class="card-body p-3">
+
+                            <h3 class="card-title h5">
+                                Gestión de clientes
+                            </h3>
+
+                            <p class="card-text">
+                                Organización de los datos de los clientes
+                                para facilitar su consulta y administración.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+
+                    <article class="card h-100">
+
+                        <div class="card-body p-3">
+
+                            <h3 class="card-title h5">
+                                Control de productos
+                            </h3>
+
+                            <p class="card-text">
+                                Registro de productos, precios y cantidades
+                                disponibles en el negocio.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+
+                    <article class="card h-100">
+
+                        <div class="card-body p-3">
+
+                            <h3 class="card-title h5">
+                                Registro de ventas
+                            </h3>
+
+                            <p class="card-text">
+                                Organización de las operaciones comerciales
+                                realizadas diariamente.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+
+                    <article class="card h-100">
+
+                        <div class="card-body p-3">
+
+                            <h3 class="card-title h5">
+                                Reportes
+                            </h3>
+
+                            <p class="card-text">
+                                Consulta de información relacionada
+                                con las ventas y los productos.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
         <!-- VIDEO -->
-        <section id="video" class="seccion">
+
+        <section id="video" class="seccion text-center mb-5">
+
             <h2>Video relacionado con el proyecto</h2>
 
             <p>
-                En esta sección incorporé un video como recurso
-                audiovisual complementario del proyecto.
+                En esta sección conservo el video incorporado
+                durante la Semana 3.
             </p>
 
             <div class="video-contenedor">
+
                 <iframe
                     src="https://www.youtube.com/embed/7dKYwWCKRx8"
                     title="Video relacionado con el proyecto"
                     loading="lazy"
-                    referrerpolicy="strict-origin-when-cross-origin"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
                     allowfullscreen>
                 </iframe>
+
             </div>
 
-            <p class="nota">
-                <a
-                    href="https://youtube.com/shorts/7dKYwWCKRx8?feature=share"
-                    target="_blank"
-                    rel="noopener noreferrer">
-                    Ver el video directamente en YouTube
-                </a>
-            </p>
+            <a
+                href="https://youtube.com/shorts/7dKYwWCKRx8?feature=share"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                Ver video en YouTube
+
+            </a>
+
         </section>
 
         <!-- CONTACTO -->
-        <section id="contacto" class="seccion">
-            <h2>Contacto</h2>
 
-            <p>
-                Para consultas relacionadas con mi proyecto académico,
-                puedes utilizar los siguientes medios de contacto:
-            </p>
+        <section id="contacto" class="mb-5">
 
-            <ul class="lista-contacto">
-                <li>
-                    <strong>Correo electrónico:</strong>
-                    <a href="mailto:yorman.tic@outlook.it">
-                        yorman.tic@outlook.it
-                    </a>
-                </li>
+            <h2 class="text-center mb-4">Contacto</h2>
 
-                <li>
-                    <strong>Teléfono:</strong>
-                    <a href="tel:+393391238926">
-                        +39 339 123 8926
-                    </a>
-                </li>
+            <div class="row g-4">
 
-                <li>
-                    <strong>WhatsApp:</strong>
-                    <a
-                        href="https://wa.me/393391238926"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        Enviar mensaje
-                    </a>
-                </li>
+                <!-- FORMULARIO -->
 
-                <li>
-                    <strong>Instagram:</strong>
-                    <a
-                        href="https://www.instagram.com/xormman/"
-                        target="_blank"
-                        rel="noopener noreferrer">
-                        @xormman
-                    </a>
-                </li>
+                <div class="col-lg-7">
 
-                <li>
-                    <strong>Dirección de ejemplo:</strong>
-                    Via Roma 25, Mestre, Venezia, Italia.
-                </li>
-            </ul>
+                    <div class="seccion p-4 h-100">
 
-            <p class="nota">
-                La dirección indicada es únicamente ilustrativa.
-                No corresponde a una oficina real del sistema.
-            </p>
+                        <h3>Formulario de contacto</h3>
+
+                        <p>
+                            Puedes completar este formulario para preparar
+                            un mensaje de correo electrónico.
+                        </p>
+
+                        <form id="formContacto">
+
+                            <div class="mb-3">
+
+                                <label for="nombre" class="form-label">
+                                    Nombre
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="nombre"
+                                    maxlength="100"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label for="correo" class="form-label">
+                                    Correo electrónico
+                                </label>
+
+                                <input
+                                    type="email"
+                                    class="form-control"
+                                    id="correo"
+                                    maxlength="150"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label for="asunto" class="form-label">
+                                    Asunto
+                                </label>
+
+                                <input
+                                    type="text"
+                                    class="form-control"
+                                    id="asunto"
+                                    maxlength="150"
+                                    required>
+
+                            </div>
+
+                            <div class="mb-3">
+
+                                <label for="mensaje" class="form-label">
+                                    Mensaje
+                                </label>
+
+                                <textarea
+                                    class="form-control"
+                                    id="mensaje"
+                                    rows="5"
+                                    maxlength="2000"
+                                    required></textarea>
+
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">
+                                Preparar correo
+                            </button>
+
+                        </form>
+
+                        <p class="text-muted small mt-3">
+                            Este formulario abre la aplicación de correo
+                            del visitante. No envía ni almacena mensajes
+                            automáticamente.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- DATOS DE CONTACTO -->
+
+                <div class="col-lg-5">
+
+                    <div class="seccion p-4 h-100">
+
+                        <h3>Mis datos de contacto</h3>
+
+                        <p>
+                            <strong>Correo:</strong><br>
+
+                            <a href="mailto:yorman.tic@outlook.it">
+                                yorman.tic@outlook.it
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Teléfono:</strong><br>
+
+                            <a href="tel:+393391238926">
+                                +39 339 123 8926
+                            </a>
+                        </p>
+
+                        <p>
+                            <strong>Dirección de ejemplo:</strong><br>
+                            Via Roma 25, Mestre, Venezia, Italia.
+                        </p>
+
+                        <a
+                            href="https://wa.me/393391238926"
+                            class="btn btn-success m-1"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            WhatsApp
+
+                        </a>
+
+                        <a
+                            href="https://www.instagram.com/xormman/"
+                            class="btn btn-outline-primary m-1"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                            Instagram
+
+                        </a>
+
+                        <a
+                            href="mailto:yorman.tic@outlook.it"
+                            class="btn btn-outline-secondary m-1">
+
+                            Correo
+
+                        </a>
+
+                        <p class="text-muted small mt-3">
+                            La dirección indicada es ficticia y se utiliza
+                            únicamente para esta actividad académica.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <!-- INFORMACIÓN COMPLEMENTARIA -->
-        <aside class="informacion-adicional">
+        <!-- INFORMACIÓN ADICIONAL -->
+
+        <aside class="informacion-adicional p-3 m-3">
+
             <h2>Información adicional</h2>
 
             <p>
-                Este sitio web se encuentra en una etapa inicial
-                de desarrollo académico.
+                Este sitio web forma parte de mi Proyecto Integrador
+                de la Unidad 1.
             </p>
 
             <p>
-                Durante la Semana 2 elaboré la primera estructura
-                de la página. En la Semana 3 incorporé etiquetas
-                semánticas HTML5, nuevas secciones, enlaces,
-                una imagen y un video.
+                En la Semana 2 desarrollé la estructura inicial.
+                En la Semana 3 incorporé etiquetas semánticas
+                y contenido multimedia.
+                En la Semana 4 mejoré el diseño mediante CSS3,
+                Bootstrap y elementos responsivos.
             </p>
 
             <p>
-                Las funcionalidades comerciales descritas forman
-                parte de la propuesta del sistema y todavía no
-                representan servicios operativos.
+                Las funcionalidades comerciales descritas
+                representan una propuesta académica
+                y todavía no están implementadas.
             </p>
+
         </aside>
 
     </main>
 
-    <footer class="pie-pagina">
-        <div class="contenedor">
+    <!-- PIE DE PÁGINA -->
+
+    <footer class="pie-pagina text-center">
+
+        <div class="container">
+
             <p>Desarrollado por Yorman Hurtado</p>
-            <p>Asignatura: Desarrollo de Aplicaciones Web</p>
-            <p>Proyecto Integrador U1 | Semana 3 | 2026</p>
+
+            <p>
+                Asignatura: Desarrollo de Aplicaciones Web
+            </p>
+
+            <p>
+                Proyecto Integrador U1 | Semana 4 | 2026
+            </p>
+
         </div>
+
     </footer>
+
+    <!-- Bootstrap JavaScript -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Formulario de contacto -->
+
+    <script>
+
+        document.getElementById("formContacto").addEventListener(
+            "submit",
+            function (evento) {
+
+                evento.preventDefault();
+
+                if (!this.reportValidity()) {
+                    return;
+                }
+
+                const nombre = document.getElementById("nombre").value.trim();
+                const correo = document.getElementById("correo").value.trim();
+                const asunto = document.getElementById("asunto").value.trim();
+                const mensaje = document.getElementById("mensaje").value.trim();
+
+                if (!nombre || !correo || !asunto || !mensaje) {
+                    return;
+                }
+
+                const cuerpo =
+                    "Nombre: " + nombre +
+                    "\nCorreo: " + correo +
+                    "\n\nMensaje:\n" + mensaje;
+
+                const enlace =
+                    "mailto:yorman.tic@outlook.it" +
+                    "?subject=" + encodeURIComponent(asunto) +
+                    "&body=" + encodeURIComponent(cuerpo);
+
+                window.location.href = enlace;
+
+            }
+        );
+
+    </script>
 
 </body>
 </html>
