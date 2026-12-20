@@ -1,111 +1,166 @@
-# Desarrollo Web - Semana 2
+# Desarrollo de Aplicaciones Web
+## Proyecto Integrador U1 - Sistema de Gestión de Ventas XYZ
 
-## Descripción del proyecto
+**Estudiante:** Yorman Hurtado  
+**Asignatura:** Desarrollo de Aplicaciones Web  
+**Unidad:** 1  
+**Avance:** Semana 3  
+**Año:** 2026  
 
-En este repositorio presento mi primera actividad de la asignatura
-Desarrollo de Aplicaciones Web.
+---
 
-Para esta entrega desarrollé una página web sencilla utilizando
-HTML5 y CSS3, con el propósito de comenzar a familiarizarme
-con la estructura de una página web y la organización de sus elementos.
+## Descripción de mi proyecto
 
-También utilicé Visual Studio Code para trabajar con los archivos
-del proyecto y GitHub para guardar y publicar mi trabajo.
+En este repositorio estoy desarrollando mi proyecto académico
+denominado Sistema de Gestión de Ventas XYZ, como parte de la
+asignatura Desarrollo de Aplicaciones Web.
 
-## Mi proyecto
+Mi proyecto consiste en una propuesta de sistema web orientado
+a la organización de ventas, clientes y productos de un negocio.
 
-La página que desarrollé lleva por nombre:
+A través de las actividades semanales voy aplicando los
+conocimientos adquiridos en clase para mejorar progresivamente
+la estructura, el contenido y la presentación de mi página web.
 
-**Sistema de Gestión de Ventas XYZ**
+Actualmente, el proyecto se encuentra en una etapa inicial
+de desarrollo, por lo que las funcionalidades comerciales
+presentadas forman parte de una propuesta.
 
-Por el momento, se trata de una página inicial en la que presento
-el nombre del sistema, una breve descripción de su propósito
-y mi nombre como autor.
+## Semana 2 - Primera versión de mi página web
 
-Mi intención con esta actividad fue poner en práctica los
-conocimientos básicos de HTML y CSS que estoy aprendiendo
-durante la asignatura.
+Durante la Semana 2 desarrollé la primera versión de mi
+proyecto utilizando HTML5 y CSS3.
 
-## Herramientas que utilicé
+En esta etapa trabajé principalmente en la creación de una
+página web sencilla que permitiera presentar el nombre del
+sistema y su propósito.
 
-Para realizar esta actividad trabajé con:
+También comencé a utilizar Visual Studio Code para organizar
+mis archivos y GitHub para almacenar mi trabajo.
 
-- **HTML5:** para crear la estructura de mi página.
-- **CSS3:** para agregar estilos y mejorar su presentación.
-- **Visual Studio Code:** para escribir y modificar el código.
-- **Git:** para llevar un control de los cambios realizados.
-- **GitHub:** para almacenar mi proyecto en un repositorio.
-- **GitHub Pages:** para publicar mi página en internet.
+### Actividades realizadas
+
+- Creé el archivo principal index.html.
+- Organicé la estructura inicial de la página.
+- Incorporé el nombre de mi proyecto.
+- Agregué una breve descripción del sistema.
+- Utilicé CSS para mejorar la presentación visual.
+- Publiqué mi primera versión en GitHub.
+
+## Semana 3 - Estructura HTML5 y etiquetas semánticas
+
+En la Semana 3 continué trabajando sobre el proyecto
+que había iniciado anteriormente.
+
+En esta actividad mi objetivo fue mejorar la organización
+del contenido utilizando las etiquetas semánticas de HTML5.
+
+También amplié la información de mi página para que
+tenga una estructura más completa y permita navegar
+entre diferentes secciones.
+
+### Cambios realizados
+
+- Organicé el encabezado utilizando header.
+- Incorporé un menú de navegación mediante nav.
+- Organicé el contenido principal con main.
+- Creé las secciones Inicio, Quiénes Somos,
+  Servicios y Contacto.
+- Utilicé section y article para distribuir el contenido.
+- Incorporé información complementaria mediante aside.
+- Agregué un pie de página utilizando footer.
+- Incluí una imagen relacionada con el proyecto.
+- Incorporé un video de YouTube mediante iframe.
+- Agregué enlaces de contacto y redes sociales.
+- Mejoré los estilos CSS para facilitar la visualización
+  de la página en diferentes dispositivos.
+
+## Herramientas utilizadas
+
+Para desarrollar mi proyecto utilicé:
+
+- HTML5: estructura y organización del contenido.
+- CSS3: diseño y presentación visual.
+- Visual Studio Code: edición del código.
+- Git: registro de cambios.
+- GitHub: almacenamiento y publicación del proyecto.
+- GitHub Pages: visualización de la página en internet.
 
 ## Organización de los archivos
 
-Mi proyecto está organizado de la siguiente manera:
-
 ```text
-DESARROLLO-DE-APLICACIONES-WEB/
+proyecto/
 │
 ├── index.html
+│
 ├── assets/
 │   ├── styles.css
-│   └── vista-previa.png
-├── publicar.sh
-└── README.md
+│   └── gestion-ventas.jpg
+│
+├── README.md
+└── publicar.sh
 ```
 
-El archivo `index.html` contiene la estructura principal de
-mi página, mientras que `styles.css` contiene los estilos
-que utilicé para mejorar su apariencia.
+El archivo index.html contiene la estructura principal
+de mi página web.
 
-También incluí este archivo README para explicar brevemente
-en qué consiste mi trabajo.
+En styles.css se encuentran los estilos que utilicé
+para mejorar su apariencia.
 
-## ¿Cómo realicé la actividad?
+La carpeta assets contiene los recursos visuales
+que forman parte del proyecto.
 
-Primero preparé mi entorno de trabajo en Visual Studio Code
-y organicé los archivos que necesitaba para desarrollar la página.
+## ¿Cómo visualizar mi proyecto?
 
-Después comencé a trabajar con HTML, utilizando etiquetas
-para colocar el título principal, el subtítulo y mi nombre.
+Para visualizar mi página puedo abrir el archivo
+index.html directamente desde un navegador web.
 
-Una vez terminada la estructura, utilicé CSS para modificar
-la presentación visual de la página.
+También puedo utilizar la extensión Live Server
+de Visual Studio Code para observar los cambios
+mientras trabajo en el código.
 
-Finalmente, guardé los archivos y utilicé Git y GitHub
-para registrar y publicar el proyecto.
+## Evolución de mi proyecto
 
-## ¿Cómo puedo visualizar mi página?
+Una de las características de este repositorio es que
+permite observar cómo he ido mejorando mi proyecto
+a través de las actividades semanales.
 
-Para visualizar el resultado puedo abrir el archivo
-`index.html` directamente desde el navegador.
+En la Semana 2 elaboré la primera versión de la página.
 
-También puedo utilizar la extensión Live Server de
-Visual Studio Code para observar los cambios mientras
-trabajo en el código.
+En la Semana 3 amplié su contenido e incorporé una
+estructura HTML5 más organizada, utilizando etiquetas
+semánticas y nuevos elementos multimedia.
 
-## Enlaces de mi proyecto
-
-**Repositorio en GitHub:**
-
-https://github.com/jorman92/DESARROLLO-DE-APLICACIONES-WEB-
-
-**Página publicada:**
-
-https://jorman92.github.io/DESARROLLO-DE-APLICACIONES-WEB-/
+Los cambios de cada etapa quedan registrados en el
+historial de commits de GitHub.
 
 ## Lo que aprendí
 
-Con esta actividad pude practicar la creación de una página
-web básica y comprender mejor cómo se relacionan HTML y CSS.
+Con esta actividad pude comprender mejor la importancia
+de utilizar correctamente las etiquetas HTML5.
 
-También me permitió familiarizarme con Visual Studio Code
-y con el uso de GitHub para organizar y compartir mis archivos.
+Aprendí que las etiquetas semánticas permiten organizar
+el contenido de una página de una manera más clara.
 
-Considero que esta primera práctica es importante porque
-me ayuda a construir una base para desarrollar páginas
-web más completas durante las próximas actividades.
+También practiqué la creación de enlaces internos,
+la incorporación de imágenes y videos, y la organización
+de diferentes secciones dentro de un mismo documento.
+
+Considero que esta actividad me permitió mejorar
+la primera versión de mi proyecto y continuar
+desarrollando mis conocimientos sobre páginas web.
+
+## Repositorio de GitHub
+
+En este repositorio se encuentran los archivos
+correspondientes al desarrollo de mi proyecto.
+
+https://github.com/jorman92/jorman92-DESARROLLO-DE-APLICACIONES-WEB-
 
 ## Autor
 
 **Yorman Hurtado**
 
-Asignatura: Desarrollo de Aplicaciones Web
+Asignatura: Desarrollo de Aplicaciones Web  
+Proyecto Integrador - Unidad 1  
+Año: 2026

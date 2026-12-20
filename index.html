@@ -1,54 +1,274 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Semana 2 - Desarrollo de Aplicaciones Web. Primera página HTML del proyecto.">
-  <title>Desarrollo Web | Sistema de Gestión de Ventas XYZ</title>
-  <link rel="stylesheet" href="assets/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sistema de Gestión de Ventas XYZ">
+    <title>Sistema de Gestión de Ventas XYZ</title>
+    <link rel="stylesheet" href="assets/styles.css">
 </head>
+
 <body>
-  <header class="site-header">
-    <p class="eyebrow">Desarrollo Web &middot; Semana 2</p>
-    <h1>Sistema de Gestión de Ventas XYZ</h1>
-    <h2>Plataforma para administrar clientes, productos y facturación</h2>
-    <h3>Desarrollado por Yorman Hurtado</h3>
-  </header>
 
-  <main>
-    <section>
-      <h2>Sobre el proyecto</h2>
-      <p>
-        Esta primera entrega de la asignatura muestra una estructura básica de HTML5:
-        una cabecera con los tres encabezados requeridos (h1, h2 y h3), una sección de
-        contenido y un pie de página. Sirve como base sobre la cual se construirán las
-        siguientes semanas.
-      </p>
-    </section>
+    <header class="encabezado">
+        <div class="contenedor">
+            <p class="etiqueta">Desarrollo Web | Semana 3</p>
+            <h1>Sistema de Gestión de Ventas XYZ</h1>
+            <p>Una solución para organizar y administrar las ventas de un negocio.</p>
+        </div>
+    </header>
 
-    <section>
-      <h2>Tecnologías utilizadas</h2>
-      <ul>
-        <li><strong>HTML5</strong> &mdash; estructura semántica del documento.</li>
-        <li><strong>CSS3</strong> &mdash; estilos básicos en una hoja externa.</li>
-        <li><strong>Git</strong> &mdash; control de versiones del código fuente.</li>
-        <li><strong>GitHub</strong> &mdash; repositorio remoto para la entrega.</li>
-        <li><strong>Visual Studio Code</strong> &mdash; editor de código.</li>
-      </ul>
-    </section>
+    <nav class="navegacion" aria-label="Navegación principal">
+        <div class="contenedor menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#quienes-somos">Quiénes Somos</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
 
-    <section>
-      <h2>Estructura de la página</h2>
-      <ol>
-        <li><code>&lt;header&gt;</code> con el título principal, el subtítulo y el autor.</li>
-        <li><code>&lt;main&gt;</code> con las secciones de contenido.</li>
-        <li><code>&lt;footer&gt;</code> con la autoría de la entrega.</li>
-      </ol>
-    </section>
-  </main>
+    <main class="contenedor">
 
-  <footer>
-    <p>Desarrollo de Aplicaciones Web &middot; Semana 2 &middot; Yorman Hurtado</p>
-  </footer>
+        <!-- INICIO -->
+        <section id="inicio" class="seccion">
+            <h2>Inicio</h2>
+
+            <p>
+                Bienvenidos al Sistema de Gestión de Ventas XYZ.
+                Este proyecto representa una propuesta de sistema web
+                para facilitar la administración de las actividades
+                comerciales de un negocio.
+            </p>
+
+            <p>
+                Mi objetivo es presentar una plataforma que permita
+                organizar la información de clientes, productos y ventas,
+                utilizando una interfaz sencilla y fácil de comprender.
+            </p>
+
+            <a class="boton" href="#servicios">Conocer los servicios</a>
+        </section>
+
+        <!-- QUIÉNES SOMOS -->
+        <section id="quienes-somos" class="seccion">
+            <h2>Quiénes Somos</h2>
+
+            <p>
+                El Sistema de Gestión de Ventas XYZ es un proyecto
+                académico que estoy desarrollando como parte de la
+                asignatura Desarrollo de Aplicaciones Web.
+                La idea principal consiste en presentar una propuesta
+                tecnológica orientada a mejorar la organización de
+                las actividades comerciales de pequeños negocios
+                y emprendimientos.
+            </p>
+
+            <p>
+                Mediante este proyecto busco representar cómo una
+                herramienta informática puede contribuir al registro
+                de productos, la administración de clientes y el
+                seguimiento de las ventas. También considero importante
+                que un sistema de este tipo tenga una presentación
+                clara, ordenada y accesible para sus usuarios.
+            </p>
+
+            <p>
+                Actualmente estoy trabajando en la estructura visual
+                de la página mediante HTML5 y CSS3. En esta tercera
+                semana incorporé nuevas secciones, un menú de navegación
+                y elementos semánticos que permiten organizar mejor
+                la información. Mi propósito es continuar mejorando
+                el proyecto durante las siguientes actividades,
+                aplicando progresivamente los conocimientos adquiridos
+                en clase.
+            </p>
+
+            <figure class="imagen-proyecto">
+                <img
+                    src="assets/gestion-ventas.jpg"
+                    alt="Imagen ilustrativa de la gestión de ventas de un negocio"
+                    loading="lazy"
+                >
+                <figcaption>
+                    Imagen ilustrativa del proyecto de gestión de ventas.
+                </figcaption>
+            </figure>
+        </section>
+
+        <!-- SERVICIOS -->
+        <section id="servicios" class="seccion">
+            <h2>Servicios y funcionalidades propuestas</h2>
+
+            <p>
+                El sistema está pensado para ofrecer las siguientes
+                funcionalidades en futuras etapas de desarrollo:
+            </p>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Gestión de clientes</h3>
+                    <p>
+                        Organización de la información de los clientes
+                        para facilitar su consulta y administración.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Control de productos</h3>
+                    <p>
+                        Registro de productos, precios y cantidades
+                        disponibles en el negocio.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Registro de ventas</h3>
+                    <p>
+                        Seguimiento de las operaciones comerciales
+                        realizadas diariamente.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Facturación</h3>
+                    <p>
+                        Propuesta de organización de comprobantes
+                        e información relacionada con las ventas.
+                    </p>
+                </article>
+
+            </div>
+
+            <h3>Principales servicios</h3>
+
+            <ul class="lista-servicios">
+                <li>Administración de clientes.</li>
+                <li>Registro y consulta de productos.</li>
+                <li>Control de ventas.</li>
+                <li>Organización de información comercial.</li>
+                <li>Consulta de reportes de ventas.</li>
+            </ul>
+        </section>
+
+        <!-- VIDEO -->
+        <section id="video" class="seccion">
+            <h2>Video relacionado con el proyecto</h2>
+
+            <p>
+                En esta sección incorporé un video como recurso
+                audiovisual complementario del proyecto.
+            </p>
+
+            <div class="video-contenedor">
+                <iframe
+                    src="https://www.youtube.com/embed/7dKYwWCKRx8"
+                    title="Video relacionado con el proyecto"
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p class="nota">
+                <a
+                    href="https://youtube.com/shorts/7dKYwWCKRx8?feature=share"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    Ver el video directamente en YouTube
+                </a>
+            </p>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="seccion">
+            <h2>Contacto</h2>
+
+            <p>
+                Para consultas relacionadas con mi proyecto académico,
+                puedes utilizar los siguientes medios de contacto:
+            </p>
+
+            <ul class="lista-contacto">
+                <li>
+                    <strong>Correo electrónico:</strong>
+                    <a href="mailto:yorman.tic@outlook.it">
+                        yorman.tic@outlook.it
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Teléfono:</strong>
+                    <a href="tel:+393391238926">
+                        +39 339 123 8926
+                    </a>
+                </li>
+
+                <li>
+                    <strong>WhatsApp:</strong>
+                    <a
+                        href="https://wa.me/393391238926"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Enviar mensaje
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Instagram:</strong>
+                    <a
+                        href="https://www.instagram.com/xormman/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        @xormman
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Dirección de ejemplo:</strong>
+                    Via Roma 25, Mestre, Venezia, Italia.
+                </li>
+            </ul>
+
+            <p class="nota">
+                La dirección indicada es únicamente ilustrativa.
+                No corresponde a una oficina real del sistema.
+            </p>
+        </section>
+
+        <!-- INFORMACIÓN COMPLEMENTARIA -->
+        <aside class="informacion-adicional">
+            <h2>Información adicional</h2>
+
+            <p>
+                Este sitio web se encuentra en una etapa inicial
+                de desarrollo académico.
+            </p>
+
+            <p>
+                Durante la Semana 2 elaboré la primera estructura
+                de la página. En la Semana 3 incorporé etiquetas
+                semánticas HTML5, nuevas secciones, enlaces,
+                una imagen y un video.
+            </p>
+
+            <p>
+                Las funcionalidades comerciales descritas forman
+                parte de la propuesta del sistema y todavía no
+                representan servicios operativos.
+            </p>
+        </aside>
+
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <p>Desarrollado por Yorman Hurtado</p>
+            <p>Asignatura: Desarrollo de Aplicaciones Web</p>
+            <p>Proyecto Integrador U1 | Semana 3 | 2026</p>
+        </div>
+    </footer>
+
 </body>
 </html>
